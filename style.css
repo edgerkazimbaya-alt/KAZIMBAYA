@@ -1,0 +1,95 @@
+/* Moshi Technical Secondary School (S0135) */
+:root {
+  --bg-950: #040d1a;
+  --bg-900: #071933;
+  --bg-800: #0c264a;
+  --bg-card: rgba(11, 34, 66, 0.92);
+  --accent: #38bdf8;
+  --gold: #eab308;
+  --text: #f1f5f9;
+  --muted: #cbd5e1;
+  --border: rgba(148, 163, 184, 0.24);
+  --radius: 10px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-950);
+  background-image: linear-gradient(180deg, rgba(4,13,26,.88), rgba(7,25,51,.94) 55%, rgba(4,13,26,.98)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Moshi_panorama_edit1.jpg?width=1600");
+  background-size: cover; background-position: center top; background-attachment: fixed;
+  color: var(--text); line-height: 1.65; min-height: 100vh;
+  display: flex; flex-direction: column;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--gold); }
+.container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; }
+.topbar { background: #020811; color: var(--muted); font-size: .84rem; padding: .45rem 0; border-bottom: 1px solid var(--border); }
+.topbar-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.badge { display: inline-block; background: rgba(56,189,248,.14); color: var(--accent); border: 1px solid rgba(56,189,248,.35); padding: .15rem .6rem; border-radius: 999px; font-size: .76rem; font-weight: 700; }
+.site-header { background: rgba(4,13,26,.97); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1000; }
+.navbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; }
+.brand { display: flex; align-items: center; gap: .75rem; color: var(--text); }
+.logo-mark { display: grid; place-items: center; width: 46px; height: 46px; border: 2px solid var(--gold); border-radius: 50%; color: var(--gold); font-weight: 900; font-size: .85rem; }
+.brand-title, .brand-sub { display: block; }
+.brand-title { font-size: 1.1rem; font-weight: 800; line-height: 1.15; }
+.brand-sub { font-size: .74rem; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.nav-links { list-style: none; display: flex; gap: .35rem; }
+.nav-links a { display: block; color: var(--text); padding: .5rem .85rem; border-radius: 6px; font-weight: 600; font-size: .93rem; }
+.nav-links a:hover, .nav-links a.active { background: var(--bg-800); color: var(--accent); outline: 1px solid rgba(56,189,248,.4); }
+.menu-toggle { display: none; background: var(--bg-800); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: .4rem .7rem; font-size: 1.2rem; cursor: pointer; }
+.hero, .page-header { padding: 3.75rem 0; background: linear-gradient(135deg, rgba(4,13,26,.9), rgba(11,38,75,.84) 60%, rgba(7,25,51,.94)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Moshi_panorama_edit1.jpg?width=1600"); background-size: cover; background-position: center; border-bottom: 3px solid var(--accent); }
+.hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 2rem; align-items: center; }
+.hero h1 { font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.15; margin: .7rem 0 1rem; }
+.hero p, .page-header p { color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.3rem; border-radius: 6px; font-weight: 700; font-size: .93rem; border: 1px solid transparent; cursor: pointer; }
+.btn-primary { background: var(--accent); color: #031020; }
+.btn-primary:hover { background: #7dd3fc; color: #031020; }
+.btn-outline { background: rgba(4,13,26,.65); color: var(--text); border-color: var(--border); }
+.section { padding: 3.25rem 0; }
+.section-header { margin-bottom: 1.75rem; }
+.kicker { color: var(--gold); font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; display: block; margin-bottom: .25rem; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.card { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.45rem; }
+.card h3 { margin-bottom: .55rem; font-size: 1.08rem; }
+.card p { color: var(--muted); font-size: .94rem; }
+.facts { list-style: none; display: grid; gap: .65rem; }
+.facts li { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: .45rem; border-bottom: 1px solid var(--border); font-size: .92rem; }
+.facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+.facts span { color: var(--muted); }
+.facts strong { font-weight: 700; text-align: right; }
+.stack { display: grid; gap: .9rem; }
+.notice { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: 8px; padding: 1.1rem 1.3rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.notice p { color: var(--muted); font-size: .92rem; margin-top: .25rem; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card); }
+table { width: 100%; border-collapse: collapse; min-width: 540px; }
+th, td { padding: .85rem 1.05rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: #020811; color: var(--accent); }
+.map-box { width: 100%; height: 300px; margin-top: 1rem; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); }
+.map-box iframe { width: 100%; height: 100%; border: 0; }
+.form-group { margin-bottom: .95rem; }
+.form-group label { display: block; margin-bottom: .3rem; font-size: .9rem; font-weight: 600; }
+.form-control { width: 100%; padding: .68rem .88rem; border-radius: 6px; border: 1px solid var(--border); background: var(--bg-950); color: var(--text); font: inherit; }
+.form-status { margin-top: .85rem; color: #7dd3fc; font-size: .9rem; }
+.form-note { color: var(--muted); font-size: .82rem; margin-top: .8rem; }
+.full-width { width: 100%; }
+.site-footer { margin-top: auto; background: #020811; border-top: 2px solid var(--accent); padding: 2.5rem 0 1.3rem; color: var(--muted); }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 2rem; margin-bottom: 1.5rem; }
+.site-footer h4 { color: var(--text); margin-bottom: .65rem; }
+.site-footer ul { list-style: none; display: grid; gap: .4rem; }
+.footer-bottom { border-top: 1px solid var(--border); padding-top: 1rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; font-size: .84rem; }
+.page-view[hidden] { display: none !important; }
+.page-view.active { display: block; }
+@media (max-width: 860px) {
+  .hero-grid, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+  .menu-toggle { display: inline-flex; }
+  .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #040d1a; flex-direction: column; padding: .75rem 1.25rem 1.25rem; border-bottom: 1px solid var(--border); }
+  .nav-links.open { display: flex; }
+}
+@media (max-width: 560px) {
+  .facts li { align-items: flex-start; flex-direction: column; gap: .15rem; }
+  .facts strong { text-align: left; }
+  .hero, .page-header { padding: 2.6rem 0; }
+}
